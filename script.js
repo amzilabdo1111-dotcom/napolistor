@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
             // ⚠️ ضع رقم الواتساب الخاص بك هنا (بدون + وبدون 0)
             // مثال: إذا كان رقمك 0612345678 اكتب 212612345678
-            const myNumber = "212637446458"; 
+            const myNumber = "21294923434"; 
 
             // تجهيز نص الرسالة
             let message = "🛒 *طلب جديد من NAPOLI STORE*\n\n";
