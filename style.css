@@ -1,0 +1,185 @@
+/* إعدادات عامة */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* الشريط العلوي */
+.header {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.logo span {
+    color: #1a73e8;
+}
+
+.header-btn {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* البانر الأزرق */
+.form-title-banner {
+    background-color: #1a73e8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.form-title-banner h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.form-title-banner p {
+    font-size: 14px;
+}
+
+/* حاوية الاستمارة */
+.form-container {
+    background-color: white;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* الحقول */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #444;
+    font-size: 15px;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fafafa;
+    transition: border 0.3s;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-color: #1a73e8;
+    outline: none;
+    background-color: #fff;
+}
+
+/* زر الإرسال */
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #1ebe57;
+}
+
+/* تنسيق التذييل (Footer) */
+.site-footer {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    border-top: 1px solid #eaeaea;
+}
+
+.trust-badge-container {
+    margin-bottom: 20px;
+}
+
+.trust-badge {
+    background-color: #1a73e8;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.footer-title {
+    font-size: 24px;
+    font-weight: 900;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.footer-address {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.footer-phone {
+    margin-bottom: 15px;
+}
+
+.footer-phone a {
+    color: #1a73e8;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer-hours {
+    color: #555;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.footer-divider {
+    height: 1px;
+    background-color: #eaeaea;
+    width: 80%;
+    margin: 0 auto 20px auto;
+}
+
+.footer-copyright {
+    color: #888;
+    font-size: 14px;
+}

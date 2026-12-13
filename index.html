@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAPOLI STORE | نابولي ستور</title>
+    
+    <!-- ربط ملف التصميم -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الشريط العلوي -->
+    <header class="header">
+        <div class="logo">NAPOLI <span>STORE</span></div>
+        <button class="header-btn">اطلب هاتفك الآن</button>
+    </header>
+
+    <!-- عنوان الاستمارة -->
+    <div class="form-title-banner">
+        <h2>يرجى تعبئة المعلومات وسيتم التواصل معك للتأكيد الطلب</h2>
+    </div>
+
+    <!-- الاستمارة -->
+    <div class="form-container">
+        <form id="orderForm">
+            
+            <div class="form-group">
+                <label>الاسم الكامل *</label>
+                <input type="text" id="name" required placeholder="أدخل اسمك الكامل">
+            </div>
+
+            <div class="form-group">
+                <label>رقم الهاتف (واتساب) *</label>
+                <input type="tel" id="phone" required pattern="0[67][0-9]{8}" placeholder="06XXXXXXXX">
+            </div>
+
+            <div class="form-group">
+                <label>المدينة *</label>
+                <input type="text" id="city" required placeholder="مثال: الدار البيضاء، الرباط...">
+            </div>
+
+            <div class="form-group">
+                <label>نوع المنتج *</label>
+                <select id="productType" required>
+                    <option value="">اختر النوع</option>
+                    <option value="هاتف جديد">هاتف جديد</option>
+                    <option value="هاتف مستعمل">هاتف مستعمل</option>
+                    <option value="إكسسوارات">إكسسوارات</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>العلامة التجارية *</label>
+                <select id="brand" required>
+                    <option value="">اختر الماركة</option>
+                    <option value="Samsung">Samsung</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Xiaomi">Xiaomi</option>
+                    <option value="Redmi">Redmi</option>
+                    <option value="Poco">Poco</option>
+                    <option value="Tecno">Tecno</option>
+                    <option value="Infinix">Infinix</option>
+                    <option value="Realme">Realme</option>
+                    <option value="Oppo">Oppo</option>
+                    <option value="Huawei">Huawei</option>
+                    <option value="Honor">Honor</option>
+                    <option value="Nokia">Nokia</option>
+                    <option value="Itel">Itel</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>الموديل المطلوب *</label>
+                <input type="text" id="model" required placeholder="مثال: Galaxy S24 أو iPhone 15">
+            </div>
+
+            <div class="form-group">
+                <label>ملاحظات إضافية</label>
+                <textarea id="notes" rows="3" placeholder="اللون، السعة التخزينية، أو أي استفسار..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">إرسال الطلب عبر واتساب</button>
+        </form>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <footer class="site-footer">
+        <div class="trust-badge-container">
+            <span class="trust-badge">متجر موثوق PRO</span>
+        </div>
+        
+        <h2 class="footer-title">NAPOLI STORE </h2>
+        
+        <p class="footer-address">حي ليساسفة، عمالة حي الحسني، الدار البيضاء</p>
+        
+        <p class="footer-phone">
+            <a href="tel:+212694854083"> 0694854083</a>
+        </p>
+        
+        <p class="footer-hours">
+            السبت - الخميس ( 10:00 - 20:00 ) | الجمعة ( 16:00 - 22:00 )
+        </p>
+        
+        <div class="footer-divider"></div>
+        
+        <p class="footer-copyright">
+            © 2026 NAPOLI STORE - جميع الحقوق محفوظة
+        </p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
